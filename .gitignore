@@ -1,0 +1,11 @@
+
+.venv/
+__pycache__/
+*.pyc
+
+*.vcd
+*.gtkw
+
+netlist/*
+
+.vscode/
